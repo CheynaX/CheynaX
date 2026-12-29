@@ -13,6 +13,8 @@ Di GitHub saya dikenal sebagai **CheynaX**, di tempat lain sebagai **BosBa0**.
 - 📡 [Firecrawl Early Radar](https://github.com/CheynaX/firecrawl-early-radar) — radar testnet/hackathon/bounty baru berbasis Firecrawl, Python stdlib, hemat kredit.
 - 🚦 [SafeSwap Check](https://github.com/CheynaX/safeswap-check) — tempel token Solana, dapat lampu hijau/kuning/merah dalam bahasa sederhana (ID/EN).
 
+- **[The Last Arisan](https://qynari.com/play/3a47dd1a-ebae-4783-a488-a15defa081c4)** — interactive story set in Kediri, East Java: keep the arisan ledger for twelve neighbours, decide who receives the final Rp12 million pot, and spot the one who's lying. ~21,000 words, 150 nodes, 10 endings, AI-generated artwork. Entered in an interactive storytelling competition (deadline 2 Feb 2027).
+
 ## Cara saya bekerja
 
 - Testnet/devnet dulu, gratis, tanpa modal — yang penting buktinya jalan.
